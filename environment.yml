@@ -1,0 +1,26 @@
+# Create the environment with:   conda env create -f environment.yml
+# Then activate it with:          conda activate hydro-workshop
+#
+# The versions are fixed on purpose: dolfyn 1.3.0 (the version used in the paper)
+# does not work with numpy 2. All of dolfyn's dependencies are installed by conda
+# here, so pip only adds dolfyn itself and cannot upgrade numpy.
+name: hydro-workshop
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=1.26
+  - scipy=1.13
+  - pandas=2.2
+  - xarray=2024.11
+  - netcdf4
+  - h5netcdf
+  - bottleneck<1.5
+  - matplotlib=3.9
+  - setuptools<70
+  - jupyterlab
+  - ipykernel
+  - pip
+  - pip:
+      - numpy<2
+      - dolfyn==1.3.0

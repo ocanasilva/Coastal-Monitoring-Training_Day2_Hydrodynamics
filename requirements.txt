@@ -1,0 +1,13 @@
+# Tested with Python 3.11. These versions are pinned on purpose:
+# dolfyn 1.3.0 (the version used in the paper) does not work with numpy 2, scipy >= 1.14 or setuptools >= 70.
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.3
+xarray==2024.11.0
+netCDF4
+bottleneck<1.5
+h5netcdf
+matplotlib==3.9.4
+setuptools<70
+dolfyn==1.3.0
+jupyterlab
