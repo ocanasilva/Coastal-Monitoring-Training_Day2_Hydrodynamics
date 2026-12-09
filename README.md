@@ -1,5 +1,7 @@
 # Hydrodynamics notebooks: currents and waves on a coral reef
 
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/ocanasilva/Coastal-Monitoring-Training_Day2_Hydrodynamics/main)
+
 **Integrated Coastal Monitoring Training · Hydrodynamics session**
 
 Four Jupyter notebooks that walk you through opening, checking, processing and plotting data from four common coastal instruments. All the data were collected at One Tree Reef (southern Great Barrier Reef) in 2024.
